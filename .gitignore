@@ -1,9 +1,13 @@
 # Ambiente virtual Python
+.venv/
 venv/
 
 # Cache e arquivos temporários do Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Configurações locais e variáveis de ambiente
 .env
